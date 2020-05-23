@@ -4,7 +4,7 @@ This repository is a bzr-to-git mirror from [lp:ubiquity-slideshow-ubuntu](https
 
 ## Purpose
 
-This branch exists to enable development and translations on the Xubuntu slideshow. Xubuntu-specific translations are synced to Transifex. Once translated at 100%, the translations are committed back to the xubuntu branch.
+This branch exists to enable development and translations on the Xubuntu slideshow. Xubuntu-specific translations are synced to [Transifex](https://www.transifex.com/xubuntu/xubuntu-slideshow/). Once translated at 100%, the translations are committed back to the xubuntu branch.
 
 ## Implementation
 
