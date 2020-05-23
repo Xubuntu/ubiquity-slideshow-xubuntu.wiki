@@ -8,7 +8,7 @@ This branch exists to enable development and translations on the Xubuntu slidesh
 
 ## Implementation
 
-* Bazaar branch lp:ubiquity-slideshow-ubuntu is mirrored using [git-remote-bzr](https://manpages.debian.org/stretch/git-remote-bzr/git-remote-bzr.1.en.html) to our master branch.
+* Bazaar branch [lp:ubiquity-slideshow-ubuntu](https://code.launchpad.net/~ubiquity-slideshow/ubiquity-slideshow-ubuntu/html) is mirrored using [git-remote-bzr](https://manpages.debian.org/stretch/git-remote-bzr/git-remote-bzr.1.en.html) to our master branch.
 * `po/xubuntu/slideshow-xubuntu.pot` is translated on Transifex from our xubuntu branch.
 * Our xubuntu branch is mirrored back to Launchpad at [lp:~xubuntu-doc/ubiquity-slideshow-ubuntu/xubuntu](https://code.launchpad.net/~xubuntu-doc/ubiquity-slideshow-ubuntu/xubuntu).
 
