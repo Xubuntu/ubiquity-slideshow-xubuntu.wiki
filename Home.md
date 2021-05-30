@@ -2,6 +2,10 @@
 
 This repository is a bzr-to-git mirror from [lp:ubiquity-slideshow-ubuntu](https://code.launchpad.net/~ubiquity-slideshow/ubiquity-slideshow-ubuntu/html), forked for Xubuntu development and translations.
 
+All changes have to be manually sent back to Launchpad with a bzr merge request.
+* [Compare to upstream](https://github.com/Xubuntu/ubiquity-slideshow-xubuntu/compare/master...xubuntu#files_bucket)
+* [Submit a merge request](https://code.launchpad.net/~ubiquity-slideshow/ubiquity-slideshow-ubuntu/html/+register-merge)
+
 ## Purpose
 
 This branch exists to enable development and translations on the Xubuntu slideshow. Xubuntu-specific translations are synced to [Transifex](https://www.transifex.com/xubuntu/xubuntu-slideshow/). Once translated at 100%, the translations are committed back to the xubuntu branch.
